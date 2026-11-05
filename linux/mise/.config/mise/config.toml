@@ -2,6 +2,7 @@
 [tools]
 node = "26"
 ruby = "4.0.9"
+gh = "latest"
 
 [settings]
 minimum_release_age = "7d"                       # default is 24h on timestamped backends
