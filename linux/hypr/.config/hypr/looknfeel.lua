@@ -21,8 +21,8 @@ hl.config({
     rounding_power = 2.0,
 
     -- The 0.05 gap is what marks the focused window.
-    active_opacity = 1,
-    inactive_opacity = 0.98,
+    active_opacity = 0.9,
+    inactive_opacity = 0.85,
 
     -- Translucency without blur makes text unreadable over these wallpapers.
     blur = {
@@ -68,3 +68,8 @@ hl.config({
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Opt another application in to Omarchy's standard transparency.
+-- Find its class with: hyprctl clients
+-- o.transparent_window("my-app")
+-- o.transparent_window("my-app", "0.9 0.85") -- Custom active/inactive opacity.
