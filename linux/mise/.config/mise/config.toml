@@ -1,37 +1,24 @@
+# ~/.config/mise/config.toml
 [tools]
-gh = "latest"
 node = "26"
-ruby = "3.4"
-
-# [tools."npm:opencode-ai"]
-# version = "1.18.14"
-# allowed_scripts = ["opencode-ai"]
+ruby = "4.0.9"
 
 [settings]
-# Performance optimizations for ThinkPad
-jobs = 8                     # Parallel installs (i7-1365U has 12 threads)
-http_timeout = "60s"           # default 30s; larger tarballs on slow links
-minimum_release_age = "7d"
-idiomatic_version_file_enable_tools = ["ruby"]
-raw = false                  # Keep output clean unless debugging
-experimental = true          # Enable new providers
-verbose = false              # Keep output clean unless debugging
-always_keep_download = false # Save SSD space
-always_keep_install = false  # Save SSD space
+minimum_release_age = "7d"                       # default is 24h on timestamped backends
+idiomatic_version_file_enable_tools = ["ruby"]   # add "node" if repos use .nvmrc/.node-version
 
 [settings.ruby]
-compile = true
+compile = true                                   # opt out of the precompiled jdx/ruby build
 
 [env]
 EDITOR = "nvim"
 KUBE_EDITOR = "nvim"
-# Skip ri/rdoc generation: saves build time and disk
-RUBY_CONFIGURE_OPTS = "--disable-install-doc"
+RUBY_CONFIGURE_OPTS = "--disable-install-doc --enable-yjit"
 
 [tasks.update]
-# Common development tasks (run with `mise run <task>`)
-description = "Upgrade toolchains and prune unreferenced versions"
-run = [
-  "mise upgrade",
-  "mise prune --yes",
-]
+description = "Upgrade toolchains"
+run = "mise upgrade"
+
+[tasks.prune]
+description = "Remove unreferenced versions (review list, then confirm)"
+run = ["mise prune --dry-run", "mise prune"]
