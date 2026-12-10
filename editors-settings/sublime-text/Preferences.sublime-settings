@@ -9,7 +9,7 @@
 
   // --- Typography ---
   "font_face": "JetBrainsMono Nerd Font",
-  "font_size": 11,
+  "font_size": 12,
   "font_options": [
     "subpixel_antialias"
   ],
@@ -26,7 +26,7 @@
   "trim_trailing_white_space_on_save": true,
   "save_on_focus_lost": true,
   "open_files_in_new_window": true,
-  "index_files": true,
+  "index_files": false,
 
   // --- Auto Complete ---
   "auto_complete_commit_on_tab": true,
@@ -45,6 +45,6 @@
 
   // --- Packages ---
   "ignored_packages": [
-    "Vintage"
+    "Vintage",
   ],
 }

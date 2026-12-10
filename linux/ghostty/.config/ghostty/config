@@ -1,6 +1,3 @@
-# Dynamic theme colors
-config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"
-
 # Font
 font-family = "JetBrainsMono Nerd Font"
 font-style = Regular
@@ -19,6 +16,7 @@ window-save-state = default
 confirm-close-surface=false
 resize-overlay = never
 gtk-toolbar-style = flat
+maximize
 
 # Themes
 # theme = "TokyoNight"
@@ -31,7 +29,7 @@ gtk-toolbar-style = flat
 # theme = "Monokai Pro Spectrum"
 # theme = "Nordfox"
 # theme = "Spacegray Bright"
-# theme = "TokyoNight Storm"
+theme = "TokyoNight Storm"
 # theme = "Ubuntu"
 
 # Cursor

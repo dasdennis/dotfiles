@@ -1,0 +1,4 @@
+blur-my-shell@aunetx
+caffeine@patapon.info
+dash-to-dock@micxgx.gmail.com
+just-perfection-desktop@just-perfection
